@@ -327,13 +327,13 @@ const Index = () => {
               opportunities. If you have a project in mind or want to
               collaborate, let's connect!
             </p>
-            <Link
+            {/* <Link
               to="/contact"
               className="inline-flex items-center px-8 py-4 bg-teal-500 text-white rounded-lg font-medium hover:bg-opacity-90 transition-all"
             >
               Get in Touch
               <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
+            </Link> */}
           </motion.div>
         </div>
       </section>
