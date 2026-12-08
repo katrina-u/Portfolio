@@ -1,9 +1,16 @@
-
 import { useEffect } from "react";
 import Layout from "@/components/Layout";
 import HeroSection from "@/components/HeroSection";
 import { motion } from "framer-motion";
-import { ArrowRight, Code, GraduationCap, Briefcase, Star, ExternalLink, Github } from "lucide-react";
+import {
+  ArrowRight,
+  Code,
+  GraduationCap,
+  Briefcase,
+  Star,
+  ExternalLink,
+  Github,
+} from "lucide-react";
 import { Link } from "react-router-dom";
 
 const Index = () => {
@@ -13,38 +20,42 @@ const Index = () => {
 
   const featuredProjects = [
     {
-      title: "Income Tax Fraud Detection",
-      description: "A system to detect fraudulent activities in income tax filings using AI and machine learning.",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8",
-      tags: ["Python", "Machine Learning", "AI"],
+      title: "Project Management System ",
+      description:
+        "A web-based system that helps, PSU - Urdaneta City Campus departments manage research and extension projects through task tracking, Kanban boards, Gantt charts, and deadline reminders.",
+      image:
+        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8",
+      tags: ["PHP", "Laravel", "Vue.js", "MySQL", "Web Dev", "Project Management", "Scrum"],
       link: "/projects",
-      code: "https://github.com/oxBinaryBrain/An_Income_Tax_Fraud_Detection_Using_AI-ML"
+      code: "https://github.com/oxBinaryBrain/An_Income_Tax_Fraud_Detection_Using_AI-ML",
     },
     {
-      title: "Oral Cancer Classification using Neural Networks",
-      description: "Machine learning model to detect and classify oral cancer levels from images.",
-      image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8",
-      tags: ["Python", "TensorFlow", "Neural Networks"],
+      title: "FIGMA Design: Baguio City Travel App",
+      description:
+        "A Figma travel app UI kit for exploring Baguio City, featuring destination discovery, attraction details, and trip planning screens with modern typography and fully editable layouts.",
+      image: "/uploads/Travel App.png",
+      tags: ["Figma", "UI/UX Design", "Prototyping", "Mobile App Design"],
       link: "/projects",
-      code: "https://github.com/oxBinaryBrain/Oral_Cancer_Classification"
+      code: "https://www.figma.com/design/fOkssBZC9TDzoOSJEzv6mJ/Travel-APP--Baguio--by-Katrina?node-id=6038-2&t=ciGSGlm0hoy3TAVY-1",
     },
     {
-      title: "Credit Card Fraud Detection",
-      description: "Machine learning model to analyze whether a credit card transaction is fraudulent or not.",
-      image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8",
-      tags: ["Python", "ML", "Data Science"],
+      title: "FIGMA Design: Fitness Mobile App",
+      description:
+        "A Figma UI kit for designing a fitness mobile app with workout tracking, and social features. It brings together everything needed from logging exercises and tracking sessions.",
+      image: "/uploads/Fitness App.png",
+      tags: ["Figma", "UI/UX Design", "Prototyping", "Mobile App Design"],
       link: "/projects",
-      code: "https://github.com/oxBinaryBrain/CC-Fraud-Detection"
+      code: "",
     },
   ];
 
   const techStack = [
-    { name: "Python", proficiency: 90 },
-    { name: "JavaScript", proficiency: 85 },
-    { name: "React.js", proficiency: 80 },
+    { name: "JavaScript", proficiency: 90 },
+    { name: "React.js", proficiency: 85 },
+    { name: "PHP", proficiency: 80 },
     { name: "Node.js", proficiency: 75 },
-    { name: "Firebase", proficiency: 70 },
-    { name: "Next.js", proficiency: 65 },
+    { name: "SQL", proficiency: 70 },
+    { name: "Typescript", proficiency: 70 },
   ];
 
   return (
@@ -66,7 +77,11 @@ const Index = () => {
             </span>
             <h2 className="text-4xl font-bold mb-6">Who I Am</h2>
             <p className="max-w-3xl mx-auto text-muted-foreground">
-              I'm a Computer Science student specializing in AI & ML. Passionate about programming, AI integration, and building innovative web applications.
+              I'm a front-end developer with 2+ years of experience building
+              customer-facing web apps and fast-turnaround marketing pages. I
+              care about clean, responsive interfaces, careful testing, and
+              shipping work that holds up in production, from automotive
+              e-commerce platforms to high-volume campaign pages.
             </p>
           </motion.div>
 
@@ -82,10 +97,12 @@ const Index = () => {
                 <Code className="w-8 h-8 text-teal-400" />
               </div>
               <h3 className="text-xl font-semibold mb-4 text-center">
-                Web Development
+                Web / Front-End Development
               </h3>
               <p className="text-muted-foreground text-center">
-                Experienced in building modern, responsive web applications using React.js, Next.js, and Node.js.
+                Building responsive, user-friendly interfaces with React.js,
+                JavaScript, HTML, and CSS, using Material UI and KendoReact for
+                international e-commerce products.
               </p>
             </motion.div>
 
@@ -100,10 +117,11 @@ const Index = () => {
                 <GraduationCap className="w-8 h-8 text-teal-400" />
               </div>
               <h3 className="text-xl font-semibold mb-4 text-center">
-                Computer Science
+                Quality & Continuous Learning
               </h3>
               <p className="text-muted-foreground text-center">
-                Strong foundation in algorithms, data structures, and programming principles.
+                BSIT graduate (Web and Mobile Technologies) with certifications
+                in manual QA, Chrome DevTools, Git, Agile Scrum, and CI/CD.
               </p>
             </motion.div>
 
@@ -118,10 +136,11 @@ const Index = () => {
                 <Briefcase className="w-8 h-8 text-teal-400" />
               </div>
               <h3 className="text-xl font-semibold mb-4 text-center">
-                AI & Machine Learning
+                Delivery & Collaboration
               </h3>
               <p className="text-muted-foreground text-center">
-                Specializing in artificial intelligence and machine learning algorithms and applications.
+                Experienced in Agile teams, UAT support, and cross-team
+                coordination.
               </p>
             </motion.div>
           </div>
@@ -159,7 +178,8 @@ const Index = () => {
             </span>
             <h2 className="text-4xl font-bold mb-6">Tech Stack</h2>
             <p className="max-w-3xl mx-auto text-muted-foreground">
-              A collection of technologies I work with to build web applications and solve complex problems.
+              A collection of technologies I work with to build web applications
+              and solve complex problems.
             </p>
           </motion.div>
 
@@ -175,7 +195,9 @@ const Index = () => {
               >
                 <div className="flex justify-between items-center mb-2">
                   <h3 className="text-lg font-medium">{tech.name}</h3>
-                  <span className="text-sm text-muted-foreground">{tech.proficiency}%</span>
+                  <span className="text-sm text-muted-foreground">
+                    {tech.proficiency}%
+                  </span>
                 </div>
                 <div className="w-full h-2 bg-secondary rounded-full overflow-hidden">
                   <motion.div
@@ -222,18 +244,25 @@ const Index = () => {
                 className="glass-panel rounded-lg overflow-hidden"
               >
                 <div className="h-48 overflow-hidden">
-                  <img 
-                    src={project.image} 
+                  <img
+                    src={project.image}
                     alt={project.title}
                     className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
                   />
                 </div>
                 <div className="p-6">
-                  <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
-                  <p className="text-muted-foreground mb-4">{project.description}</p>
+                  <h3 className="text-xl font-semibold mb-2">
+                    {project.title}
+                  </h3>
+                  <p className="text-muted-foreground mb-4">
+                    {project.description}
+                  </p>
                   <div className="flex flex-wrap gap-2 mb-6">
                     {project.tags.map((tag) => (
-                      <span key={tag} className="text-xs py-1 px-3 bg-secondary rounded-full">
+                      <span
+                        key={tag}
+                        className="text-xs py-1 px-3 bg-secondary rounded-full"
+                      >
                         {tag}
                       </span>
                     ))}
@@ -294,8 +323,9 @@ const Index = () => {
             </div>
             <h2 className="text-3xl font-bold mb-4">Let's Work Together</h2>
             <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
-              I'm currently available for freelance work and open to new opportunities.
-              If you have a project in mind or want to collaborate, let's connect!
+              I'm currently available for freelance work and open to new
+              opportunities. If you have a project in mind or want to
+              collaborate, let's connect!
             </p>
             <Link
               to="/contact"

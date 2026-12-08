@@ -2,7 +2,14 @@ import { useEffect } from "react";
 import Layout from "@/components/Layout";
 import { motion } from "framer-motion";
 import { AnimatedText } from "@/components/AnimatedText";
-import { Code, GraduationCap, BookOpen, Coffee, User, Heart } from "lucide-react";
+import {
+  Code,
+  GraduationCap,
+  BookOpen,
+  Coffee,
+  User,
+  Heart,
+} from "lucide-react";
 import InfoCard from "@/components/InfoCard";
 
 const About = () => {
@@ -11,16 +18,16 @@ const About = () => {
   }, []);
 
   const skills = [
-    { name: "Python", level: "Advanced" },
     { name: "JavaScript", level: "Advanced" },
+    { name: "CSS", level: "Advanced" },
     { name: "React.js", level: "Intermediate" },
     { name: "Node.js", level: "Intermediate" },
-    { name: "Next.js", level: "Intermediate" },
+    { name: "SQL", level: "Intermediate" },
     { name: "C++", level: "Intermediate" },
-    { name: "Machine Learning", level: "Intermediate" },
-    { name: "CSS", level: "Intermediate" },
-    { name: "Blockchain", level: "Beginner" },
+    { name: "Typescript", level: "Intermediate" },
     { name: "AI", level: "Intermediate" },
+    { name: "Material UI", level: "Beginner" },
+    { name: "Selenium", level: "Beginner" },
   ];
 
   return (
@@ -41,7 +48,8 @@ const About = () => {
             </h1>
             <div className="max-w-3xl mx-auto">
               <p className="text-lg text-muted-foreground">
-                I'm a Computer Science student passionate about creating innovative solutions through programming and technology.
+                I'm a Computer Science student passionate about creating
+                innovative solutions through programming and technology.
               </p>
             </div>
           </motion.div>
@@ -51,14 +59,16 @@ const About = () => {
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              whileHover={{ boxShadow: "0 20px 25px -5px rgba(155, 135, 245, 0.15)" }}
+              whileHover={{
+                boxShadow: "0 20px 25px -5px rgba(155, 135, 245, 0.15)",
+              }}
             >
               <div className="glass-panel h-full p-8 rounded-lg">
                 <div className="relative w-full h-80 rounded-lg mb-8 overflow-hidden">
                   <div className="absolute inset-0 bg-gradient-to-br from-brand-purple/20 to-blue-500/20"></div>
-                  <img 
-                    src="/uploads/me.png" 
-                    alt="Profile" 
+                  <img
+                    src="/uploads/me.jpg"
+                    alt="Profile"
                     className="w-full h-full object-cover rounded-lg"
                   />
                 </div>
@@ -76,19 +86,30 @@ const About = () => {
               </h2>
               <div className="space-y-4 text-muted-foreground">
                 <p>
-                  I'm <motion.span 
+                  I'm{" "}
+                  <motion.span
                     className="text-brand-purple font-semibold"
                     whileHover={{ color: "#8B5CF6" }}
-                  >Uday G</motion.span>, a Computer Science student specializing in AI & Machine Learning at Presidency University, Bengaluru.
+                  >
+                    Katrina
+                  </motion.span>
+                  , I'm a Front-End Developer with 2+ years of production
+                  experience, currently based in Pasig City. I started out as an
+                  IT intern at the Bureau of Internal Revenue, then led my
+                  team's capstone project at Pangasinan State University.
                 </p>
                 <p>
-                  My journey in programming began with an interest in solving complex problems. This led me to explore various programming languages and technologies, with a focus on web development and artificial intelligence.
+                  After that, I built customer-facing React platforms for
+                  international automotive brands at Inchcape Digital, and most
+                  recently worked as a Webpage Support contractor at Truegenics,
+                  building and debugging marketing funnel pages. Along the way,
+                  I've worked in Agile Scrum teams using JIRA and handled QA,
+                  UI/UX design, and front-end development.
                 </p>
                 <p>
-                  I'm passionate about building web applications and software that is not only functional but also intuitive and user-friendly. I believe in continuous learning and staying updated with the latest technologies.
-                </p>
-                <p>
-                  When I'm not coding, I enjoy exploring new technologies, solving algorithmic problems, contributing to open-source projects and playing video games.
+                  When I'm not coding, I enjoy gaming, tending my garden, and
+                  capturing moments through photography. They keep me creative,
+                  patient, and curious, and they often inspire my design work.
                 </p>
               </div>
             </motion.div>
@@ -103,7 +124,8 @@ const About = () => {
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold mb-6">Professional Skills</h2>
               <p className="text-muted-foreground max-w-3xl mx-auto">
-                These are the technologies and programming languages I've worked with and continue to develop expertise in.
+                These are the technologies and programming languages I've worked
+                with and continue to develop expertise in.
               </p>
             </div>
 
@@ -114,22 +136,28 @@ const About = () => {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3, delay: 0.1 * index }}
-                  whileHover={{ 
-                    scale: 1.05, 
+                  whileHover={{
+                    scale: 1.05,
                     boxShadow: "0 10px 25px -5px rgba(155, 135, 245, 0.2)",
-                    y: -5
+                    y: -5,
                   }}
                   className="glass-panel p-6 rounded-lg text-center"
                 >
-                  <motion.h3 
+                  <motion.h3
                     className="font-semibold mb-2"
                     whileHover={{ color: "#9b87f5" }}
-                  >{skill.name}</motion.h3>
-                  <span className={`text-xs py-1 px-3 rounded-full ${
-                    skill.level === 'Advanced' ? 'bg-brand-purple/20 text-brand-purple' :
-                    skill.level === 'Intermediate' ? 'bg-blue-500/20 text-blue-400' :
-                    'bg-green-500/20 text-green-400'
-                  }`}>
+                  >
+                    {skill.name}
+                  </motion.h3>
+                  <span
+                    className={`text-xs py-1 px-3 rounded-full ${
+                      skill.level === "Advanced"
+                        ? "bg-brand-purple/20 text-brand-purple"
+                        : skill.level === "Intermediate"
+                          ? "bg-blue-500/20 text-blue-400"
+                          : "bg-green-500/20 text-green-400"
+                    }`}
+                  >
                     {skill.level}
                   </span>
                 </motion.div>
@@ -149,10 +177,14 @@ const About = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <InfoCard icon={User} title="Personal Interests">
                 <ul className="space-y-2 text-muted-foreground">
-                  {["Exploring new technologies", "Solving algorithmic challenges", 
-                    "Open-source contributions", "Web development projects"].map((interest, i) => (
-                    <motion.li 
-                      key={i} 
+                  {[
+                    "Gaming",
+                    "Gardening",
+                    "Photography",
+                    "Building small design and web projects",
+                  ].map((interest, i) => (
+                    <motion.li
+                      key={i}
                       className="flex items-center"
                       whileHover={{ x: 5, color: "#9b87f5" }}
                     >
@@ -165,10 +197,14 @@ const About = () => {
 
               <InfoCard icon={Code} title="Coding Philosophy">
                 <ul className="space-y-2 text-muted-foreground">
-                  {["Clean and maintainable code", "Focus on user experience", 
-                    "Continuous learning and improvement", "Building with scalability in mind"].map((philosophy, i) => (
-                    <motion.li 
-                      key={i} 
+                  {[
+                    "Clean and maintainable code",
+                    "User-centered design",
+                    "Testing before shipping",
+                    "Continuous learning and improvement",
+                  ].map((philosophy, i) => (
+                    <motion.li
+                      key={i}
                       className="flex items-center"
                       whileHover={{ x: 5, color: "#9b87f5" }}
                     >
@@ -181,10 +217,14 @@ const About = () => {
 
               <InfoCard icon={GraduationCap} title="Education Journey">
                 <ul className="space-y-2 text-muted-foreground">
-                  {["Computer Science fundamentals", "Data structures and algorithms", 
-                    "Machine learning and AI", "Self-taught web development"].map((journey, i) => (
-                    <motion.li 
-                      key={i} 
+                  {[
+                    "IT fundamentals",
+                    "Hands-on QA and Agile Scrum experience",
+                    "UI/UX design",
+                    "Self-directed front-end learning and projects",
+                  ].map((journey, i) => (
+                    <motion.li
+                      key={i}
                       className="flex items-center"
                       whileHover={{ x: 5, color: "#9b87f5" }}
                     >
@@ -197,10 +237,14 @@ const About = () => {
 
               <InfoCard icon={BookOpen} title="Future Goals">
                 <ul className="space-y-2 text-muted-foreground">
-                  {["Mastering advanced AI techniques", "Building impactful web applications", 
-                    "Contributing to open-source projects", "Exploring blockchain development"].map((goal, i) => (
-                    <motion.li 
-                      key={i} 
+                  {[
+                    "Growing as a front-end and UI/UX professional",
+                    "Mastering ServiceNow development",
+                    "Building impactful, user-friendly web applications",
+                    "Mentoring and collaborating with teams",
+                  ].map((goal, i) => (
+                    <motion.li
+                      key={i}
                       className="flex items-center"
                       whileHover={{ x: 5, color: "#9b87f5" }}
                     >

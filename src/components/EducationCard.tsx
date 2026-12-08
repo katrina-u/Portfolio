@@ -59,7 +59,7 @@ const EducationCard = ({
             </div>
             <div className="flex items-center">
               <Award className="h-4 w-4 mr-1" />
-              CGPA: {cgpa}
+              GPA: {cgpa}
             </div>
           </div>
         </div>

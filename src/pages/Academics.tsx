@@ -1,4 +1,3 @@
-
 import { useEffect } from "react";
 import Layout from "@/components/Layout";
 import { motion } from "framer-motion";
@@ -15,89 +14,140 @@ const Academics = () => {
   const education = [
     {
       id: 1,
-      institution: "Presidency University, Bengaluru",
-      degree: "Bachelor of Technology (B.Tech)",
-      field: "Computer Science & Engineering (Specialization in AI & ML)",
-      duration: "2021 - Present",
-      location: "Bengaluru, Karnataka",
-      cgpa: "In Progress",
+      institution: "Pangasinan State University",
+      degree: "Bachelor of Science in Information Technology",
+      field: "Web and Mobile Technologies",
+      duration: "2019 - 2023",
+      location: "Urdaneta City, Pangasinan, Philippines",
+      cgpa: "3.17 / 4.00",
       details: [
-        "Specializing in Artificial Intelligence and Machine Learning",
-        "Key courses include Data Structures, Algorithms, Machine Learning",
-        "Actively participating in research projects related to AI/ML"
-      ]
+        "Specialized in Web and Mobile Technologies, focusing on front-end development and UI/UX design",
+        "Led a team of 5 as Team Leader and front-end developer for the capstone Project Management System",
+        "Completed an IT internship at the Bureau of Internal Revenue (Mar - Jul 2023)",
+      ],
     },
     {
       id: 2,
-      institution: "MES Kishora Kendra",
-      degree: "Pre-University College",
-      field: "Science Stream",
-      duration: "2019 - 2021",
-      location: "Bengaluru, Karnataka",
-      cgpa: "8.5",
+      institution: "PHINMA-UPANG COLLEGE URDANETA",
+      degree: "TVL Strand",
+      field: "ICT",
+      duration: "2017 - 2019",
+      location: "Urdaneta City, Pangasinan, Philippines",
+      cgpa: "95/100",
       details: [
-        "Major subjects included Physics, Mathematics, Chemistry, Computer Science",
-        "Highlights: Advanced Mathematics & Computer Science",
-        "Developed strong foundation in scientific principles and programming"
-      ]
+        "Completed the TVL Strand with a specialization in Information and Communications Technology (ICT)",
+        "Built early foundations in computer programming, computer systems, and web design",
+        "Developed hands-on technical skills that led to pursuing a degree in Information Technology",
+      ],
     },
     {
-      id: 3,
-      institution: "Nelamangala, Bengaluru",
-      degree: "Secondary High School",
-      field: "NCERT-based Curriculum",
-      duration: "2012 - 2019",
-      location: "Bengaluru, Karnataka",
-      cgpa: "9.09",
-      details: [
-        "Strong foundation in Science",
-        "Studied foundations of Mathematics"
-      ]
-    }
+      id: 2,
+      institution: "Our Lady of Manaoag Innovative School",
+      degree: "",
+      field: "",
+      duration: "2006 - 2016",
+      location: "Manaoag, Pangasinan, Philippines",
+      cgpa: "",
+      details: [],
+    },
   ];
 
   const certifications = [
     {
       id: 1,
-      name: "Python Programming",
-      issuer: "Coursera",
-      date: "2022",
-      description: "Comprehensive course covering advanced Python concepts and applications."
+      name: "Postman API Fundamentals Student Expert",
+      issuer: "Postman",
+      date: "December 2026",
+      description:
+        "Covers API prototyping, testing, and documentation using Postman.",
     },
     {
       id: 2,
-      name: "Web Development with JavaScript",
+      name: "Mastering Google Chrome DevTools Course",
       issuer: "Udemy",
-      date: "2022",
-      description: "In-depth training on building modern web applications using JavaScript."
+      date: "March 2025",
+      description:
+        "Hands-on training in using Chrome DevTools to inspect, debug, and optimize web pages.",
     },
     {
       id: 3,
-      name: "Machine Learning Fundamentals",
-      issuer: "edX",
-      date: "2023",
-      description: "Introduction to machine learning algorithms and their implementation."
+      name: "Quality Assurance Mastery - Manual Software Testing",
+      issuer: "Udemy",
+      date: "October 2024",
+      description:
+        "Covers manual testing fundamentals, including test case design and bug reporting.",
     },
     {
       id: 4,
-      name: "React.js Development",
-      issuer: "freeCodeCamp",
-      date: "2023",
-      description: "Building interactive user interfaces with React.js framework."
-    }
+      name: "The Git & Github Bootcamp",
+      issuer: "Udemy",
+      date: "September 2024",
+      description:
+        "Comprehensive course on version control with Git and GitHub for collaborative software development.",
+    },
+    {
+      id: 5,
+      name: "Agile Scrum + Scrum Master Certification Prep",
+      issuer: "Udemy",
+      date: "August 2024",
+      description:
+        "Covers Agile and Scrum principles, roles, and ceremonies, with preparation for Scrum Master certification.",
+    },
+    {
+      id: 6,
+      name: "GitLab CI: Pipelines, CI/CD and DevOps",
+      issuer: "Udemy",
+      date: "March 2024",
+      description:
+        "Teaches how to build GitLab CI/CD pipelines for continuous integration and deployment.",
+    },
+    {
+      id: 7,
+      name: "Learn JIRA with real-world examples (+Confluence bonus)",
+      issuer: "Udemy",
+      date: "January 2024",
+      description:
+        "Practical training in JIRA and Confluence for managing tasks and documentation in Agile teams.",
+    },
+    {
+      id: 8,
+      name: "Build Websites from Scratch with HTML & CSS",
+      issuer: "Udemy",
+      date: "November 2023",
+      description:
+        "Covers building responsive websites from the ground up using HTML and CSS.",
+    },
+    {
+      id: 9,
+      name: "Create a Website Using Wordpress : Free Hosting & Sub-domain",
+      issuer: "Coursera",
+      date: "September 2023",
+      description:
+        "Guided project on building and launching a WordPress website with free hosting and a sub-domain.",
+    },
+    {
+      id: 10,
+      name: "Introduction to JavaScript",
+      issuer: "Sololearn",
+      date: "August 2023",
+      description:
+        "Introductory course on JavaScript fundamentals for web development.",
+    },
   ];
 
   const courseHighlights = [
-    "Data Structures and Algorithms",
-    "Machine Learning",
-    "Artificial Intelligence",
+    "Web Systems and Technologies",
+    "Mobile Application Development",
+    "Front-End Web Development",
     "Database Management Systems",
-    "Computer Networks",
-    "Operating Systems",
-    "Web Technologies",
     "Software Engineering",
-    "Cloud Computing",
-    "Blockchain Technology"
+    "Human-Computer Interaction",
+    "UI/UX Design",
+    "Software Testing and Quality Assurance",
+    "Systems Analysis and Design",
+    "Project Management",
+    "Information Assurance and Security",
+    "ITSMD",
   ];
 
   return (
@@ -118,7 +168,8 @@ const Academics = () => {
             </h1>
             <div className="max-w-3xl mx-auto">
               <p className="text-lg text-muted-foreground">
-                My academic journey, courses, and educational achievements that have shaped my technical expertise.
+                My academic journey, courses, and educational achievements that
+                have shaped my technical expertise.
               </p>
             </div>
           </motion.div>
@@ -156,18 +207,22 @@ const Academics = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.7 }}
-            whileHover={{ boxShadow: "0 20px 25px -5px rgba(155, 135, 245, 0.1)" }}
+            whileHover={{
+              boxShadow: "0 20px 25px -5px rgba(155, 135, 245, 0.1)",
+            }}
             className="mb-24"
           >
-            <h2 className="text-3xl font-bold mb-12 text-center">Key Courses</h2>
-            
+            <h2 className="text-3xl font-bold mb-12 text-center">
+              Key Courses
+            </h2>
+
             <div className="glass-panel p-10 rounded-lg">
               <div className="flex items-center justify-center mb-8">
                 <div className="bg-teal-500/10 p-4 rounded-full">
                   <BookOpen className="h-8 w-8 text-teal-400" />
                 </div>
               </div>
-              
+
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {courseHighlights.map((course, index) => (
                   <motion.div
@@ -175,10 +230,10 @@ const Academics = () => {
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.3, delay: 0.8 + index * 0.05 }}
-                    whileHover={{ 
-                      scale: 1.05, 
-                      backgroundColor: "rgba(155, 135, 245, 0.2)", 
-                      color: "#9b87f5"
+                    whileHover={{
+                      scale: 1.05,
+                      backgroundColor: "rgba(155, 135, 245, 0.2)",
+                      color: "#9b87f5",
                     }}
                     className="flex items-center p-4 bg-secondary/50 rounded-lg"
                   >
@@ -196,11 +251,13 @@ const Academics = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.9 }}
           >
-            <h2 className="text-3xl font-bold mb-12 text-center">Certifications</h2>
-            
+            <h2 className="text-3xl font-bold mb-12 text-center">
+              Certifications
+            </h2>
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {certifications.map((cert, index) => (
-                <CertificationCard 
+                <CertificationCard
                   key={cert.id}
                   name={cert.name}
                   issuer={cert.issuer}

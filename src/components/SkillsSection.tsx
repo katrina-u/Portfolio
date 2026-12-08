@@ -8,32 +8,29 @@ const SkillsSection = () => {
 
   const skills = [
     { name: "JavaScript", category: "Frontend", color: "#F7DF1E", bgColor: "bg-yellow-500/20" },
-    { name: "Python", category: "AI/ML", color: "#3776AB", bgColor: "bg-blue-500/20" },
-    { name: "R-Programming", category: "AI/ML", color: "#276DC3", bgColor: "bg-blue-600/20" },
+    { name: "Python", category: "Frontend", color: "#3776AB", bgColor: "bg-blue-500/20" },
     { name: "NextJS", category: "Frontend", color: "#000000", bgColor: "bg-gray-900/20" },
     { name: "ReactJs", category: "Frontend", color: "#61DAFB", bgColor: "bg-cyan-500/20" },
     { name: "HTML", category: "Frontend", color: "#E34F26", bgColor: "bg-red-500/20" },
     { name: "CSS", category: "Frontend", color: "#1572B6", bgColor: "bg-blue-600/20" },
-    { name: "BootStrap", category: "Frontend", color: "#7952B3", bgColor: "bg-purple-600/20" },
+    { name: "Material UI", category: "Frontend", color: "#7952B3", bgColor: "bg-purple-600/20" },
+    { name: "Bootstrap", category: "Frontend", color: "#7952B3", bgColor: "bg-purple-600/20" },
     { name: "Tailwind", category: "Frontend", color: "#06B6D4", bgColor: "bg-cyan-500/20" },
     { name: "Node.JS", category: "Backend", color: "#339933", bgColor: "bg-green-600/20" },
-    { name: "Express.JS", category: "Backend", color: "#000000", bgColor: "bg-red-900/20" },
-    { name: "MongoDB", category: "Database", color: "#47A248", bgColor: "bg-green-500/20" },
     { name: "MySQL", category: "Database", color: "#4479A1", bgColor: "bg-blue-500/20" },
     { name: "GitHub", category: "Tool", color: "#181717", bgColor: "bg-gray-900/20" },
     { name: "VSCode", category: "Tool", color: "#181717", bgColor: "bg-blue-900/20" },
     { name: "Git", category: "Tool", color: "#F05032", bgColor: "bg-red-500/20" },
-    { name: "Pandas", category: "AI/ML", color: "#150458", bgColor: "bg-indigo-900/20" },
-    { name: "Numpy", category: "AI/ML", color: "#013243", bgColor: "bg-purple -900/20" },
-    { name: "Matplotlib", category: "AI/ML", color: "#11557C", bgColor: "bg-blue-700/20" },
-    { name: "OpenCV", category: "AI/ML", color: "#5C3EE8", bgColor: "bg-purple-600/20" },
-    { name: "Tensorflow", category: "AI/ML", color: "#FF6F00", bgColor: "bg-orange-600/20" },
     { name: "Vue.JS", category: "Frontend", color: "#F24E1E", bgColor: "bg-indigo-900/20" },
     { name: "Firebase", category: "Database", color: "#F24E1E", bgColor: "bg-red-500/20" },
+    { name: "Figma", category: "Design", color: "#1ef21e", bgColor: "bg-red-500/20" },
+    { name: "Adobe Photoshop", category: "Design", color: "#a88377", bgColor: "bg-red-500/20" },
+    { name: "Adobe Illustrator", category: "Design", color: "#a88377", bgColor: "bg-red-500/20" },
+    { name: "Adobe Premiere Pro", category: "Design", color: "#a88377", bgColor: "bg-red-500/20" },
     
   ];
 
-  const categories = ["All","Frontend", "AI/ML", "Backend", "Databases", "Tools"];
+  const categories = ["All","Frontend", "Backend", "Databases", "Tool", "Design"];
 
   const filteredSkills = activeFilter === "All" 
     ? skills 
@@ -48,22 +45,24 @@ const SkillsSection = () => {
 
   const getSkillIcon = (name: string) => {
     const iconMap: { [key: string]: string } = {
+      "Adobe Photoshop": "devicon-photoshop-plain",
+      "Adobe Illustrator": "devicon-illustrator-plain",
+      "Adobe Premiere Pro": "devicon-premierepro-plain",
       "JavaScript": "devicon-javascript-plain",
       "Python": "devicon-python-plain",
-      "R-Programming": "devicon-r-original",
       "NextJS": "devicon-nextjs-original",
       "ReactJs": "devicon-react-original",
       "HTML": "devicon-html5-plain",
       "CSS": "devicon-css3-plain",
-      "BootStrap": "devicon-bootstrap-plain",
+      "Material UI": "devicon-materialui-plain",
+      "Bootstrap": "devicon-bootstrap-plain",
+      "Figma": "devicon-figma-plain",
       "Tailwind": "devicon-tailwindcss-plain",
       "Node.JS": "devicon-nodejs-plain",
-      "Express.JS": "devicon-express-original",
       "Firebase": "devicon-firebase-plain",
-      "MongoDB": "devicon-mongodb-plain",
       "MySQL": "devicon-mysql-plain",
       "GitHub": "devicon-github-original",
-      "VSCode": "devicon-vscode-original",
+      "VSCode": "devicon-vscode-plain",
       "Git": "devicon-git-plain",
       "Pandas": "devicon-pandas-original",
       "Numpy": "devicon-numpy-original",

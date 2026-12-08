@@ -4,10 +4,10 @@ import { motion } from "framer-motion";
 import { AnimatedText } from "@/components/AnimatedText";
 import PrintableResume from "@/components/PrintableResume";
 import SkillsSection from "@/components/SkillsSection";
-import { 
-  Briefcase, 
-  GraduationCap, 
-  Code, 
+import {
+  Briefcase,
+  GraduationCap,
+  Code,
   Award,
   CheckCircle2,
   Brain,
@@ -18,7 +18,7 @@ import {
   Palette,
   Wrench,
   Target,
-  Bot
+  Bot,
 } from "lucide-react";
 
 const Resume = () => {
@@ -30,192 +30,268 @@ const Resume = () => {
 
   const education = [
     {
-      institution: "Presidency University, Bengaluru",
-      degree: "Bachelor of Technology (B.Tech)",
-      field: "Computer Science & Engineering (AI & ML)",
-      duration: "2021 - 2025",
-      gpa: "3.0/4.0",
-      location: "Bengaluru, India",
+      institution: "Pangasinan State University, Urdaneta City",
+      degree: "Bachelor of Science in Information Technology",
+      field: "Web and Mobile Technologies",
+      duration: "2019 - 2023",
+      gpa: "3.17 / 4.00",
+      location: "Urdaneta City, Pangasinan, Philippines",
     },
     {
-      institution: "MES Kishora Kendra, Bengaluru",
-      degree: "Pre-University College",
-      field: "Science Stream",
-      duration: "2019 - 2021",
-      gpa: "85%",
-      location: "Bengaluru, India",
+      institution: "PHINMA-UPANG COLLEGE URDANETA",
+      degree: "TVL Strand",
+      field: "ICT (Information and Communication Technology)",
+      duration: "2017 - 2019",
+      gpa: "95",
+      location: "Urdaneta City, Pangasinan, Philippines",
     },
   ];
 
   const experience = [
     {
-      position: "Freelance Developer",
-      company: "Self-employed",
-      duration: "January 2023 - Present",
-      description: "Working as a freelance developer on various projects, specializing in web development and AI solutions.",
+      position: "Webpage Support",
+      company: "Truegenics Pte. Ltd.",
+      duration: "July 2025 - December 2025",
+      description:
+        "Contract web support role building and maintaining marketing funnel pages for Truegenics Pte. Ltd.",
       responsibilities: [
-        "Developed full-stack web applications for clients using React, Node.js, and MongoDB",
-        "Created AI-powered solutions for data analysis and automation",
-        "Managed project timelines and client communication",
-        "Integrated AI tools into development workflows for improved efficiency"
-      ]
+        "Built 5+ customer-facing funnel pages daily, including sales, upsell, promo, and checkout pages, using HTML and CSS",
+        "Debugged live pages for non-technical teammates, fixing layout breaks, form errors, and cross-browser issues",
+        "Ran pre-publish QA across devices and browsers, and supported UAT and split-test page setups",
+      ],
     },
     {
-      position: "Web Developer Intern",
-      company: "SkillCraft Technologies",
-      duration: "November 2024 - December 2024",
-      description: "Developed and maintained web applications using React.js and Node.js. Collaborated with senior developers to implement new features and fix bugs.",
+      position: "Front End Developer",
+      company: "Inchcape Digital",
+      duration: "October 2023 - April 2025",
+      description:
+        "Front-end developer building white-label e-commerce platforms for international automotive brands at Inchcape Digital.",
       responsibilities: [
-        "Developed responsive front-end interfaces using React.js",
-        "Implemented RESTful APIs using Node.js and Express",
-        "Participated in code reviews and team meetings",
-        "Optimized applications for maximum speed and scalability"
-      ]
+        "Built customer-facing features for white-label automotive e-commerce platforms using ReactJS, JavaScript, HTML, CSS, Material UI, and KendoReact",
+        "Delivered a full client roadmap one month ahead of schedule by resolving bugs early and completing UI/UX handovers on time",
+        "Took part in Agile Scrum ceremonies and backlog refinement, using JIRA, Confluence, Git, GitHub, and GitLab",
+      ],
     },
     {
-      position: "Open Source Contributor",
-      company: "GitHub Community",
-      duration: "January 2022 - Present",
-      description: "Actively contributed to various open-source projects, focusing on web development and machine learning libraries.",
+      position: "Information Technology Intern",
+      company: "Bureau of Internal Revenue",
+      duration: "March 2023 - July 2023",
+      description:
+        "Supported daily operations at the Bureau of Internal Revenue through citizen assistance, digital record keeping, and video production.",
       responsibilities: [
-        "Fixed bugs and implemented new features in popular repositories",
-        "Collaborated with developers worldwide through pull requests",
-        "Improved documentation for better user experience",
-        "Participated in code reviews and discussions"
-      ]
+        "Guided citizens through 500+ daily paper-based transactions, ensuring accurate routing and requirements",
+        "Updated and maintained digital records in Microsoft Excel to keep data accurate and organized",
+        "Edited videos for official internal use, taking initiative beyond core internship tasks",
+      ],
+    },
+    {
+      position: "Capstone Project: Front End Developer & Team Leader",
+      company: "Pangasinan State University",
+      duration: "September 2022 - August 2023",
+      description:
+        "Developed and maintained web applications using React.js and Node.js. Collaborated with senior developers to implement new features and fix bugs.",
+      responsibilities: [
+        "Led a team of 5 through the full Agile Scrum lifecycle as Team Leader and front-end developer",
+        "Owned the UI/UX design and built the front-end using HTML, CSS, Bootstrap, and Vue.js",
+        "Delivered Kanban boards, Gantt charts, and deadline reminders, validated through the System Usability Scale",
+      ],
     },
   ];
 
   const projects = [
     {
-      title: "Income Tax Fraud Detection",
-      description: "Developed an AI-powered system to detect fraudulent activities in income tax filings using machine learning algorithms and data pattern analysis.",
-      technologies: ["Python", "Machine Learning", "AI", "Data Analysis", "TensorFlow"],
-      duration: "03/2023 - 04/2023",
-      type: "Open-source",
+      title: "Project Management System - Urdaneta City Campus",
+      description:
+        "Developed a web-based Project Management System to help PSU-Urdaneta City Campus departments manage research, extension, and income-generating projects more efficiently.",
+      technologies: [
+        "PHP",
+        "Laravel",
+        "Vue.js",
+        "MySQL",
+        "Web Dev",
+        "Project Management",
+        "Scrum",
+      ],
+      duration: "09/2022 - 08/2023",
+      type: "Capstone Project",
       accomplishments: [
-        "Created custom algorithms to identify suspicious patterns in tax filings",
-        "Implemented a dashboard to visualize fraud detection metrics",
-        "Achieved 92% accuracy in identifying fraudulent transactions"
-      ]
+        "Replaced manual, communication-heavy processes with task tracking, Kanban boards, and Gantt charts",
+        "Added deadline reminders for deans, chairpersons, faculty, and staff",
+        "Validated the system through the System Usability Scale (SUS) and presented it to university stakeholders",
+      ],
     },
     {
-      title: "Oral Cancer Detection",
-      description: "Built a deep learning model to detect and classify oral cancer stages from medical images, helping in early diagnosis and treatment planning.",
-      technologies: ["Python", "TensorFlow", "Neural Networks", "Computer Vision", "OpenCV"],
-      duration: "05/2023 - 08/2023",
-      type: "2nd Year Project",
-      accomplishments: [
-        "Conducted data collection and preprocessing for oral cancer detection",
-        "Designed and implemented a machine learning model for image classification using CNNs",
-        "Achieved 89% accuracy in detecting early-stage oral cancer"
-      ]
-    },
-    {
-      title: "Object Tracking using OpenCV",
-      description: "Developed an object detection and tracking system using OpenCV and KCF Tracker that can identify and follow objects in video streams.",
-      technologies: ["Python", "OpenCV", "Computer Vision", "AI"],
-      duration: "03/2023 - 04/2023",
-      type: "Open-source",
-      accomplishments: [
-        "Developed an open-source AI project for object detection using encoded data",
-        "Utilized compatible video sources to recognize objects seen through a camera",
-        "Implemented real-time tracking with minimal latency"
-      ]
-    },
-    {
-      title: "Credit Card Fraud Detection",
-      description: "Created a machine learning model to analyze whether credit card transactions are fraudulent by identifying unusual patterns and anomalies.",
-      technologies: ["Python", "Machine Learning", "Data Science", "Statistical Analysis"],
-      duration: "01/2023 - 03/2023",
+      title: "Baguio City Travel App UI Kit",
+      description:
+        "Designed a mobile travel app UI kit for exploring Baguio City, with clean layouts and modern typography.",
+      technologies: [
+        "Figma",
+        "UI/UX Design",
+        "Prototyping",
+        "Mobile App Design",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+      ],
+      duration: "06/2024 - 06/2024",
       type: "Personal Project",
       accomplishments: [
-        "Trained models on large datasets of transaction data",
-        "Implemented feature engineering to improve detection accuracy",
-        "Developed a real-time alert system for suspicious transactions"
-      ]
+        "Designed destination discovery and attraction detail screens",
+        "Created trip planning screens for itineraries and local spots",
+        "Built fully editable layouts using a free font for easy customization",
+      ],
     },
     {
-      title: "Contextualized Topic Modeling",
-      description: "Built a Python package to run contextualized topic modeling with BERT embeddings, enabling more accurate text analysis and categorization.",
-      technologies: ["Python", "NLP", "BERT", "Machine Learning"],
-      duration: "11/2022 - 01/2023",
-      type: "Research Project",
+      title: "Fitness Mobile App UI Kit",
+      description:
+        "Designed a mobile fitness app UI kit that covers workout tracking, session logging, and social features.",
+      technologies: [
+        "Figma",
+        "UI/UX Design",
+        "Prototyping",
+        "Mobile App Design",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+      ],
+      duration: "02/2025 - 02/2025",
+      type: "Personal Project",
       accomplishments: [
-        "Created a reusable library for topic modeling tasks",
-        "Implemented BERT embeddings for improved contextual understanding",
-        "Published package with documentation for community use"
-      ]
+        "Designed workout tracking screens for logging exercises and sessions",
+        "Added social features to keep users engaged and motivated",
+        "Delivered 5 screens with a component set and design style guide for consistent, editable layouts",
+      ],
     },
   ];
 
   const certifications = [
     {
-      name: "API Prototyping Learning Path",
+      name: "Postman API Fundamentals Student Expert",
       issuer: "Postman",
-      date: "December 2024",
+      date: "December 2026",
       skills: "API Prototyping, API Testing, API Documentation",
-      credential: "PST-APL-2024"
+      credential: "PST-APL-2024",
     },
     {
-      name: "Career Essentials in Generative AI",
-      issuer: "Microsoft and LinkedIn",
-      date: "November 2024",
-      skills: "Generative AI, Prompt Engineering, LLM Applications",
-      credential: "MSLI-GAI-2024"
-    },
-    {
-      name: "Learning Microsoft Power BI",
-      issuer: "Infosys Springboard",
-      date: "November 2024",
-      skills: "Microsoft Power BI, Data Visualization, Business Intelligence",
-      credential: "ISB-PBI-2024"
-    },
-    {
-      name: "Neural Networks and Deep Learning",
-      issuer: "Great Learning",
-      date: "January 2024",
-      skills: "Neural Networks, Deep Learning, AI Architecture",
-      credential: "GL-NNDL-2024"
-    },
-    {
-      name: "Real Life Machine Learning and Data Science Projects",
+      name: "Mastering Google Chrome DevTools Course",
       issuer: "Udemy",
-      date: "November 2022",
-      skills: "Machine Learning, Data Science, Practical Implementation",
-      credential: "UC-e1c70903-b810-4b6b-8749-eebd3345715"
+      date: "March 2025",
+      skills: "Google Chrome DevTools",
+      credential: "UC-820c77ca-b6ae-4af2-b2fc-941835a5d5f9",
+    },
+    {
+      name: "Quality Assurance Mastery - Manual Software Testing",
+      issuer: "Udemy",
+      date: "October 2024",
+      skills: "Quality Assurance",
+      credential: "UC-2bd88086-927c-4dd2-96d9-24bca7417b8e",
+    },
+    {
+      name: "The Git & Github Bootcamp",
+      issuer: "Udemy",
+      date: "September 2024",
+      skills: "Git, GitHub, Version Control, Software Development",
+      credential: "UC-e4fa7844-76fc-4cc9-99d1-f595fa3e7c5d",
+    },
+    {
+      name: "Agile Scrum + Scrum Master Certification Prep",
+      issuer: "Udemy",
+      date: "August 2024",
+      skills:
+        "Scrum, Agile Methodology, Scrum Master, Agile Project Management",
+      credential: "UC-1059b623-f12b-4202-9d6e-b06828bea0dd",
+    },
+    {
+      name: "GitLab CI: Pipelines, CI/CD and DevOps",
+      issuer: "Udemy",
+      date: "March 2024",
+      skills:
+        "DevOps, GitLab CI/CD, Continuous Integration, Continuous Deployment",
+      credential: "UC-3e73ff93-80b3-4aaa-beb2-6288b2e6de16",
+    },
+    {
+      name: "Learn JIRA with real-world examples (+Confluence bonus)",
+      issuer: "Udemy",
+      date: "January 2024",
+      skills:
+        "Confluence, JIRA, Software Development Life Cycle, Agile Methodology",
+      credential: "ID UC-77fa1931-1ad6-4ced-b439-9c09f0eaadae",
+    },
+    {
+      name: "Build Websites from Scratch with HTML & CSS",
+      issuer: "Udemy",
+      date: "November 2023",
+      skills: "Website Building, HTML, CSS, Responsive Design, Software Design",
+      credential: "UC-6f937e60-311f-4cc5-98c9-a0e3fa57851c",
+    },
+    {
+      name: "Create a Website Using Wordpress : Free Hosting & Sub-domain",
+      issuer: "Coursera",
+      date: "September 2023",
+      skills: "Website Building, HTML, CSS, Responsive Design, Wordpress",
+      credential: "N/A",
+    },
+    {
+      name: "Introduction to JavaScript",
+      issuer: "Sololearn",
+      date: "August 2023",
+      skills: "JavaScript, Web Development, Programming",
+      credential: "N/A",
     },
   ];
 
   const softSkills = [
-    { skill: "Problem Solving", description: "Analytical approach to complex technical challenges" },
-    { skill: "Communication", description: "Clear technical and non-technical communication" },
-    { skill: "Team Collaboration", description: "Effective work in cross-functional teams" },
-    { skill: "Adaptability", description: "Quick learning of new technologies and methodologies" },
-    { skill: "Time Management", description: "Efficient project delivery within deadlines" },
-    { skill: "Critical Thinking", description: "Analytical evaluation of solutions and approaches" },
+    {
+      skill: "Problem Solving",
+      description:
+        "Breaking down complex technical issues to find practical fixes",
+    },
+    {
+      skill: "Communication",
+      description:
+        "Explaining ideas clearly to both technical and non-technical people",
+    },
+    {
+      skill: "Team Collaboration",
+      description:
+        "Working smoothly with designers, developers, and stakeholders",
+    },
+    {
+      skill: "Adaptability",
+      description: "Picking up new tools and ways of working with ease",
+    },
+    {
+      skill: "Time Management",
+      description: "Delivering projects on schedule while keeping quality high",
+    },
+    {
+      skill: "Critical Thinking",
+      description:
+        "Weighing options carefully before choosing the best approach",
+    },
   ];
 
   const resumeHighlights = [
-    { 
-      title: "AI & ML Specialist", 
-      description: "Specialized in machine learning algorithms and AI applications with practical implementation experience",
-      icon: <Brain className="h-8 w-8 text-brand-purple" />
+    {
+      title: "Web Developer",
+      description: "Builds responsive web apps using React, HTML, and CSS",
+      icon: <Code className="h-8 w-8 text-brand-purple" />,
     },
-    { 
-      title: "Full-Stack Developer", 
-      description: "Proficient in both front-end and back-end technologies, creating complete web solutions",
-      icon: <Code className="h-8 w-8 text-brand-purple" />
+    {
+      title: "UI/UX Designer",
+      description:
+        "Designs user-centered interfaces, from wireframes to Figma prototypes",
+      icon: <Brain className="h-8 w-8 text-brand-purple" />,
     },
-    { 
-      title: "Web Developer", 
-      description: "Experienced in building web applications using react framework and plain HTML and CSS",
-      icon: <Cpu className="h-8 w-8 text-brand-purple" />
+    {
+      title: "Quality Assurance Specialist",
+      description:
+        "Skilled in manual testing, test case design, and bug tracking in Agile teams",
+      icon: <Cpu className="h-8 w-8 text-brand-purple" />,
     },
-    { 
-      title: "Data Analyst", 
-      description: "Skilled in data analysis, visualization, and extracting actionable insights",
-      icon: <Database className="h-8 w-8 text-brand-purple" />
+    {
+      title: "IT Support Specialist",
+      description:
+        "Experienced in troubleshooting hardware, software, and network issues with clear communication",
+      icon: <Database className="h-8 w-8 text-brand-purple" />,
     },
   ];
 
@@ -235,7 +311,9 @@ const Resume = () => {
                 {highlight.icon}
               </div>
               <div>
-                <h3 className="text-xl font-semibold mb-1 text-white">{highlight.title}</h3>
+                <h3 className="text-xl font-semibold mb-1 text-white">
+                  {highlight.title}
+                </h3>
                 <p className="text-muted-foreground">{highlight.description}</p>
               </div>
             </motion.div>
@@ -255,7 +333,9 @@ const Resume = () => {
             {softSkills.map((item, index) => (
               <div key={index} className="bg-secondary/50 p-4 rounded-lg">
                 <h4 className="font-medium text-lg mb-1">{item.skill}</h4>
-                <p className="text-sm text-muted-foreground">{item.description}</p>
+                <p className="text-sm text-muted-foreground">
+                  {item.description}
+                </p>
               </div>
             ))}
           </div>
@@ -286,7 +366,9 @@ const Resume = () => {
                   <div>
                     <h3 className="text-xl font-semibold">{edu.degree}</h3>
                     <div className="text-lg mt-1">{edu.institution}</div>
-                    <div className="text-muted-foreground mt-1">{edu.field}</div>
+                    <div className="text-muted-foreground mt-1">
+                      {edu.field}
+                    </div>
                   </div>
                 </div>
               </div>
@@ -294,8 +376,12 @@ const Resume = () => {
                 <div className="px-3 py-1 rounded-full text-sm bg-brand-purple/10 text-brand-purple">
                   {edu.gpa}
                 </div>
-                <div className="text-sm text-muted-foreground mt-2">{edu.duration}</div>
-                <div className="text-sm text-muted-foreground mt-1">{edu.location}</div>
+                <div className="text-sm text-muted-foreground mt-2">
+                  {edu.duration}
+                </div>
+                <div className="text-sm text-muted-foreground mt-1">
+                  {edu.location}
+                </div>
               </div>
             </div>
             <div className="mt-4 pl-4 border-l-2 border-brand-purple/30">
@@ -332,19 +418,19 @@ const Resume = () => {
                   <>
                     <li className="text-sm flex items-center">
                       <span className="h-1.5 w-1.5 bg-brand-purple rounded-full mr-2"></span>
-                      Physics
+                      Web Development
                     </li>
                     <li className="text-sm flex items-center">
                       <span className="h-1.5 w-1.5 bg-brand-purple rounded-full mr-2"></span>
-                      Chemistry
+                      UI/UX and Multimedia Design
                     </li>
                     <li className="text-sm flex items-center">
                       <span className="h-1.5 w-1.5 bg-brand-purple rounded-full mr-2"></span>
-                      Mathematics
+                      Quality Assurance & Testing
                     </li>
                     <li className="text-sm flex items-center">
                       <span className="h-1.5 w-1.5 bg-brand-purple rounded-full mr-2"></span>
-                      Computer Science
+                      Database Management Systems
                     </li>
                   </>
                 )}
@@ -385,7 +471,9 @@ const Resume = () => {
                 {exp.duration}
               </div>
             </div>
-            <p className="text-muted-foreground mb-4 pl-0 md:pl-12">{exp.description}</p>
+            <p className="text-muted-foreground mb-4 pl-0 md:pl-12">
+              {exp.description}
+            </p>
             <div className="pl-0 md:pl-12">
               <h4 className="font-medium mb-2">Key Responsibilities:</h4>
               <ul className="space-y-2">
@@ -430,7 +518,7 @@ const Resume = () => {
               </div>
             </div>
             <p className="text-muted-foreground mb-4">{project.description}</p>
-            
+
             <div className="mb-4">
               <h4 className="font-medium mb-2">Key Accomplishments:</h4>
               <ul className="space-y-2">
@@ -442,11 +530,11 @@ const Resume = () => {
                 ))}
               </ul>
             </div>
-            
+
             <div className="flex flex-wrap gap-2 mt-4">
               {project.technologies.map((tech) => (
-                <span 
-                  key={tech} 
+                <span
+                  key={tech}
                   className="text-xs py-1 px-3 bg-secondary rounded-full"
                 >
                   {tech}
@@ -482,8 +570,11 @@ const Resume = () => {
                   {cert.issuer} • {cert.date}
                 </div>
                 <div className="flex flex-wrap gap-2 mb-2">
-                  {cert.skills.split(', ').map((skill) => (
-                    <span key={skill} className="text-xs px-2 py-1 bg-secondary inline-block rounded-full">
+                  {cert.skills.split(", ").map((skill) => (
+                    <span
+                      key={skill}
+                      className="text-xs px-2 py-1 bg-secondary inline-block rounded-full"
+                    >
                       {skill}
                     </span>
                   ))}
@@ -519,8 +610,10 @@ const Resume = () => {
             </h1>
             <div className="max-w-3xl mx-auto">
               <p className="text-lg text-muted-foreground">
-                I'm an aspiring developer specializing in web development, AI, and machine learning.
-                My goal is to leverage these technologies to create innovative solutions for real-world problems.
+                I'm an aspiring developer specializing in web development, UI/UX
+                design, and quality assurance. My goal is to leverage these
+                technologies to create innovative solutions for real-world
+                problems.
               </p>
             </div>
           </motion.div>
@@ -537,11 +630,31 @@ const Resume = () => {
           <div className="mb-8">
             <div className="flex flex-wrap justify-center gap-4">
               {[
-                { id: "skills", icon: <Code className="h-5 w-5" />, label: "Skills" },
-                { id: "education", icon: <GraduationCap className="h-5 w-5" />, label: "Education" },
-                { id: "experience", icon: <Briefcase className="h-5 w-5" />, label: "Experience" },
-                { id: "projects", icon: <Code className="h-5 w-5" />, label: "Projects" },
-                { id: "certifications", icon: <Award className="h-5 w-5" />, label: "Certifications" },
+                {
+                  id: "skills",
+                  icon: <Code className="h-5 w-5" />,
+                  label: "Skills",
+                },
+                {
+                  id: "education",
+                  icon: <GraduationCap className="h-5 w-5" />,
+                  label: "Education",
+                },
+                {
+                  id: "experience",
+                  icon: <Briefcase className="h-5 w-5" />,
+                  label: "Experience",
+                },
+                {
+                  id: "projects",
+                  icon: <Code className="h-5 w-5" />,
+                  label: "Projects",
+                },
+                {
+                  id: "certifications",
+                  icon: <Award className="h-5 w-5" />,
+                  label: "Certifications",
+                },
               ].map((tab) => (
                 <motion.button
                   key={tab.id}

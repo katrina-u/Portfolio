@@ -8,10 +8,10 @@ import ParticleBackground from "./ParticleBackground";
 import FloatingElements from "./FloatingElements";
 
 const phrases = [
-  "Full Stack Developer",
-  "AI & ML Enthusiast",
   "Web Developer",
-  "Data Analyst"
+  "UI/UX Designer",
+  "Quality Assurance Engineer",
+  "Application Support"
 ];
 
 const HeroSection = () => {
@@ -121,7 +121,7 @@ const HeroSection = () => {
                   backgroundSize: "200% 200%"
                 }}
               >
-                Uday G
+                Katrina Urbano
               </motion.span>
             </motion.h1>
             
@@ -143,8 +143,8 @@ const HeroSection = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.4 }}
             >
-              Passionate about programming and software development with expertise in Python, JavaScript, and C++.
-              Building modern web applications using Node.js, React.js, and Next.js. Freelancer specializing in AI-powered solutions.
+              Passionate about web development with expertise in Python, JavaScript, and C++.
+              Building modern web applications using Node.js, React.js, and Next.js. IT professional specializing in AI-powered solutions.
             </motion.p>
             
             <motion.div 
@@ -258,15 +258,15 @@ const HeroSection = () => {
                 
                 <SkillCard 
                   icon={GitBranch}
-                  title="AI & Machine Learning"
+                  title="Versioning Control"
                   description="Model development & deployment"
                   className="col-span-3 row-span-2"
                 />
                 
                 <SkillCard 
                   icon={Code}
-                  title="Next.js"
-                  description="React framework"
+                  title="Vue.js"
+                  description="Javascript framework"
                   className="col-span-3 row-span-2"
                 />
               </div>
