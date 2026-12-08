@@ -31,7 +31,7 @@ const Navbar = () => {
     { name: "Academics", path: "/academics" },
     { name: "Projects", path: "/projects" },
     { name: "Resume", path: "/resume" },
-    { name: "Contact", path: "/contact" },
+    // { name: "Contact", path: "/contact" },
   ];
 
   const navbarVariants = {
