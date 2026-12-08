@@ -40,7 +40,7 @@ const Projects = () => {
         "Project Management",
         "Scrum",
       ],
-      code: "https://github.com/oxBinaryBrain/An_Income_Tax_Fraud_Detection_Using_AI-ML",
+      code: "",
       category: "web",
     },
     {
@@ -60,7 +60,7 @@ const Projects = () => {
         "A Figma UI kit for designing a fitness mobile app with workout tracking, and social features. It brings together everything needed from logging exercises and tracking sessions.",
       image: "/uploads/Fitness App.png",
       tags: ["Figma", "UI/UX Design", "Prototyping", "Mobile App Design"],
-      code: "",
+      code: "https://www.figma.com/design/LL0hcsmlJGZ3jQPPsSyViC/Fitness-Mobile-App---Katrina?node-id=24-354&t=HcswtFYXMKOkfMJX-1",
       category: "design",
     },
   ];
