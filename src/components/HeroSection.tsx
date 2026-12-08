@@ -161,7 +161,7 @@ const HeroSection = () => {
                 }}
                 whileTap={{ scale: 0.95 }}
               >
-                <Link to="/contact" className="inline-flex items-center bg-teal-500 text-white px-6 py-3 rounded-lg font-medium transition-all">
+                <Link to="https://www.linkedin.com/in/katrinaurbano/" className="inline-flex items-center bg-teal-500 text-white px-6 py-3 rounded-lg font-medium transition-all">
                   Get in Touch
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
