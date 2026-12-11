@@ -10,6 +10,7 @@ import { ThemeProvider } from "./components/ThemeProvider";
 // Pages
 import Index from "./pages/Index";
 import About from "./pages/About";
+import VA from "./pages/VirtualAssistant";
 import Academics from "./pages/Academics";
 import Projects from "./pages/Projects";
 import Resume from "./pages/Resume";
@@ -31,6 +32,7 @@ const App = () => (
             <Routes>
               <Route path="/" element={<Index />} />
               <Route path="/about" element={<About />} />
+              <Route path="/virtual-assistant" element={<VA />} />
               <Route path="/academics" element={<Academics />} />
               <Route path="/projects" element={<Projects />} />
               <Route path="/resume" element={<Resume />} />
